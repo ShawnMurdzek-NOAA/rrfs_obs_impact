@@ -1,3 +1,2 @@
 # folder | display label | optional URL of data folder
-gaea_rrfsv2c|RRFSv2c (Gaea)
-rrfs_mpasjedi_conv_sate|RRFS MPAS-JEDI Conventional + Satellite
+aircft_retv5 | aircft_retv5 (Gaea C7)

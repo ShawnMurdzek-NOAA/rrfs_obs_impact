@@ -1,20 +1,20 @@
 # All cycle times are UTC. Relative paths are relative to the repository root.
-mode: realtime  # realtime or retro
+mode: retro  # realtime or retro
 
 realtime:
   lookback_hours: 42  # Exactly 42 hourly cycles, including the end cycle
   lag_hours: 3        # End cycle = current UTC hour minus this delay
 
 retro:
-  start_time: "2026111800"  # YYYYMMDDHH, inclusive
-  end_time:   "2026111802"  # YYYYMMDDHH, inclusive
+  start_time: "2024050612"  # YYYYMMDDHH, inclusive
+  end_time:   "2024050712"  # YYYYMMDDHH, inclusive
 
 experiment:
-  name: gaea_rrfsv2c
+  name: aircft_retv5
   # Paste the checkDA Assimilated observations string unchanged.
-  data_types: "t181,t183,t187,q181,q183,q187,ps181,ps187,uv281,uv284,uv287,t120,q120,ps120,uv220,t133,q133,uv233,t180,t183,q180,q183,ps180,uv280,uv282,uv284"
+  data_types: "t181,t183,t187,q181,q183,q187,ps181,ps187,uv281,uv284,uv287,t120,q120,ps120,uv220,t130,t131,t133,t134,t135,q133,q134,uv230,uv231,uv233,uv234,uv235,t180,t183,q180,q183,ps180,uv280,uv282,uv284"
   # Verify this path for the selected experiment before running.
-  data_path: /gpfs/f6/bil-pmp/world-shared/llin/rrfsv2c/RRFSv2c/com/rrfs/v2.1.4/
+  data_path: /gpfs/f7/wrfruc/scratch/Shawn.S.Murdzek/aircraft_da_tests/aircft_retv5/RRFSv2/com/rrfs/v2.1.4
   # Directory containing jdiag_TYPE.nc for each cycle.
   # Set this to the actual diagnostic subdirectory before running.
   # Available fields: data_path, ymd, year, month, day, hour, cycle.
